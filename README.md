@@ -1,4 +1,4 @@
-# ShopEase - E-Commerce Checkout Abandonment Analysis and Optimization
+# ShopEase – E-Commerce Checkout Abandonment Analysis and Optimization
 
 ## Project Overview
 
@@ -16,29 +16,29 @@ The business needs to understand where customers are abandoning the checkout pro
 
 The objective of this project is to:
 
-* Identify checkout abandonment points
-* Analyze payment-related failures
-* Compare checkout performance across devices
-* Evaluate the impact of shipping fees
-* Identify process gaps
-* Recommend checkout improvements
-* Define business requirements and user stories
-* Establish KPIs to measure improvement
+- Identify checkout abandonment points
+- Analyze payment-related failures
+- Compare checkout performance across devices
+- Evaluate the impact of shipping fees
+- Identify process gaps
+- Recommend checkout improvements
+- Define business requirements and user stories
+- Establish KPIs to measure improvement
 
 ## Key Findings
 
-| Metric                   |                 Result |
-| ------------------------ | ---------------------: |
-| Checkout Completion Rate |                 63.60% |
-| Target Completion Rate   |                 70.00% |
-| Gap to Target            | 6.40 percentage points |
-| Payment Failure Rate     |                 12.80% |
-| Average Checkout Time    |           4.46 minutes |
-| Average Cart Value       |              ₹2,645.29 |
-| Highest Payment Failure  |        Wallet - 14.53% |
-| Lowest Payment Failure   |          Card - 10.87% |
-| Mobile Completion Rate   |                 67.24% |
-| Desktop Completion Rate  |                 61.11% |
+| Metric | Result |
+|---|---:|
+| Checkout Completion Rate | 63.60% |
+| Target Completion Rate | 70.00% |
+| Gap to Target | 6.40 percentage points |
+| Payment Failure Rate | 12.80% |
+| Average Checkout Time | 4.46 minutes |
+| Average Cart Value | ₹2,645.29 |
+| Highest Payment Failure | Wallet - 14.53% |
+| Lowest Payment Failure | Card - 10.87% |
+| Mobile Completion Rate | 67.24% |
+| Desktop Completion Rate | 61.11% |
 
 ## Key Insights
 
@@ -66,61 +66,45 @@ This suggests that shipping fee alone may not be a strong predictor of checkout 
 
 ## AS-IS Process
 
-Customer
-
-Add to Cart
-
-View Cart
-
-Login or Sign Up
-
-Enter Address
-
-Select Delivery
-
-Payment
-
-Order Confirmation
+1. Customer
+2. Add to Cart
+3. View Cart
+4. Login or Sign Up
+5. Enter Address
+6. Select Delivery
+7. Payment
+8. Order Confirmation
 
 ## Current Pain Points
 
-* Customers may abandon checkout when required to log in or create an account.
-* Shipping charges may not be visible early enough in the process.
-* Payment failures may interrupt the checkout journey.
-* Multiple checkout steps may increase completion time.
-* Device-specific usability issues may affect checkout completion.
+- Customers may abandon checkout when required to log in or create an account.
+- Shipping charges may not be visible early enough in the process.
+- Payment failures may interrupt the checkout journey.
+- Multiple checkout steps may increase completion time.
+- Device-specific usability issues may affect checkout completion.
 
 ## Gap Analysis
 
-| Current Situation                         | Gap                            | Proposed Improvement                    |
-| ----------------------------------------- | ------------------------------ | ------------------------------------
-| Login or account creation may be required | Additional customer friction   | Guest Checkout                          
-| Shipping charges may be shown late        | Lack of cost transparency      | Display shipping charges before payment 
-| Payment transactions can fail             | Potential checkout abandonment | Payment retry                           
-| Checkout contains multiple steps          | Longer checkout journey        | Simplify checkout                       
-| Device performance varies                 | Inconsistent user experience   | Improve device-specific usability       
+| Current Situation | Gap | Proposed Improvement |
+|---|---|---|
+| Login or account creation may be required | Additional customer friction | Guest Checkout |
+| Shipping charges may be shown late | Lack of cost transparency | Display shipping charges before payment |
+| Payment transactions can fail | Potential checkout abandonment | Payment retry |
+| Checkout contains multiple steps | Longer checkout journey | Simplify checkout |
+| Device performance varies | Inconsistent user experience | Improve device-specific usability |
 
 ## TO-BE Process
 
-Customer
-
-Add to Cart
-
-View Cart
-
-Start Checkout
-
-Guest Checkout or Login
-
-Enter Address
-
-Delivery
-
-Order Summary and Shipping Charges
-
-Payment
-
-Order Confirmation
+1. Customer
+2. Add to Cart
+3. View Cart
+4. Start Checkout
+5. Guest Checkout or Login
+6. Enter Address
+7. Delivery
+8. Order Summary and Shipping Charges
+9. Payment
+10. Order Confirmation
 
 ## Proposed Improvements
 
@@ -134,37 +118,37 @@ Order Confirmation
 
 ## Business Requirements
 
-| ID    | Business Requirement                                        |
-| ----- | ----------------------------------------------------------- |
-| 01 | Reduce checkout abandonment and improve checkout completion |
-| 02 | Enable customers to complete checkout as guests             |
-| 03 | Display shipping charges before payment                     |
-| 04 | Reduce payment-related checkout failures                    |
-| 05 | Simplify the checkout process                               |
+| ID | Business Requirement |
+|---|---|
+| BR01 | Reduce checkout abandonment and improve checkout completion |
+| BR02 | Enable customers to complete checkout as guests |
+| BR03 | Display shipping charges before payment |
+| BR04 | Reduce payment-related checkout failures |
+| BR05 | Simplify the checkout process |
 
 ## Key User Stories
 
-### 01 - Guest Checkout
+### 01 – Guest Checkout
 
 As a customer, I want to complete my purchase without creating an account so that I can checkout quickly.
 
-### 02 - Delivery Address
+### 02 – Delivery Address
 
 As a customer, I want to enter and edit my delivery address so that my order is delivered to the correct location.
 
-### 03 - Shipping Charges
+### 03 – Shipping Charges
 
 As a customer, I want to see shipping charges before payment so that I know the total cost of my order.
 
-### 04 - Payment Method
+### 04 – Payment Method
 
 As a customer, I want to choose my preferred payment method so that I can complete my purchase conveniently.
 
-### 05 - Payment Retry
+### 05 – Payment Retry
 
 As a customer, I want to retry a failed payment without restarting checkout so that I can complete my purchase.
 
-### 06 - Order Confirmation
+### 06 – Order Confirmation
 
 As a customer, I want to receive an order confirmation after successful payment so that I know my order has been placed successfully.
 
@@ -172,48 +156,40 @@ As a customer, I want to receive an order confirmation after successful payment 
 
 The following KPIs can be used to measure the effectiveness of the proposed improvements:
 
-* Checkout Completion Rate
-* Checkout Abandonment Rate
-* Payment Failure Rate
-* Average Checkout Time
-* Payment Retry Success Rate
-* Guest Checkout Completion Rate
-* Device-wise Completion Rate
-* Average Cart Value
+- Checkout Completion Rate
+- Checkout Abandonment Rate
+- Payment Failure Rate
+- Average Checkout Time
+- Payment Retry Success Rate
+- Guest Checkout Completion Rate
+- Device-wise Completion Rate
+- Average Cart Value
 
 ## Business Analyst Skills Demonstrated
 
-* Business Problem Analysis
-* Data Analysis
-* Requirements Gathering
-* Business Requirements Documentation
-* User Story Writing
-* Acceptance Criteria
-* AS-IS and TO-BE Process Mapping
-* Gap Analysis
-* KPI Definition
-* Process Improvement
-* Customer Journey Analysis
+- Business Problem Analysis
+- Data Analysis
+- Requirements Gathering
+- Business Requirements Documentation
+- User Story Writing
+- Acceptance Criteria
+- AS-IS and TO-BE Process Mapping
+- Gap Analysis
+- KPI Definition
+- Process Improvement
+- Customer Journey Analysis
 
 ## Project Files
 
-```text
-ShopEase/
-|
-├── excel/
-│ └── ShopEase_Checkout_Analysis.xlsx
-│
-├── sql/
-│ └── ShopEase_Checkout_Analysis.sql
-│
-├── powerbi/
-│ └── ShopEase_Checkout_Dashboard.pbix
-│
-├── docs/
-│ └── ShopEase_Checkout_Abandonment_Case_Study.pdf
-│
-└── README.md
-```
+All project files are maintained in the root directory of this repository.
+
+| File | Description |
+|---|---|
+| `Excel.xlsx` | Excel-based checkout data analysis |
+| `SQL.sql` | SQL queries for checkout and payment analysis |
+| `PowerBI.pbix` | Interactive Power BI dashboard |
+| `Case_Study.docx` | Business analysis case study documentation |
+| `README.md` | Project overview, findings and business analysis |
 
 ## Project Outcome
 
