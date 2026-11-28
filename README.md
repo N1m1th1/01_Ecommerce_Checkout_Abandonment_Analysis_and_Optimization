@@ -6,6 +6,10 @@ ShopEase is an e-commerce Business Analysis case study focused on understanding 
 
 The project analyzes checkout performance, payment failures, device behavior, checkout duration, and shipping fees. The findings are translated into business requirements, user stories, acceptance criteria, gap analysis, and a proposed future-state process.
 
+## Power BI Dashboard Preview
+
+<img width="817" height="484" alt="{C1BB0419-D2B2-4EB8-BD6F-A49D38591867}" src="https://github.com/user-attachments/assets/1c88daa7-6f76-4246-9eec-7e82facc9b63" />
+
 ## Business Problem
 
 ShopEase has a checkout completion rate of 63.60%, which is below the business target of 70%.
